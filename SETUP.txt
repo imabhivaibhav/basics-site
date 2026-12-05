@@ -1,0 +1,32 @@
+CLOUDFLARE SE WEBSITE + DOWNLOADS (GitHub sirf storage)
+=======================================================
+Pehle: 845165.xyz Cloudflare mein add ho (nameservers Cloudflare ke hon).
+
+A. Website (Cloudflare Pages)
+  1. GitHub par repo banao (private chalega), is folder ki files push karo.
+  2. Cloudflare > Workers & Pages > Create > Pages > Connect to Git > repo chuno.
+     Framework: None | Build command: (khali) | Output directory: /  > Deploy.
+  3. Pages project > Custom domains > 845165.xyz add karo.
+  4. Repo mein push karoge to site apne aap update hogi.
+
+B. Installer ki file-almari (Cloudflare R2)
+  1. R2 > Create bucket: basics-updates   (card maang sakta hai; free tier hai)
+  2. Bucket > Settings > Custom Domains > Add: updates.845165.xyz
+  (CORS ki zarurat nahi - releases.json site par hi hai.)
+
+C. Har naye version par
+  1. package.json mein "version" badhao (2.0.0 > 2.0.1)
+  2. npm run dist
+  3. npm run release -- "Kya naya hai 1" "Kya naya hai 2"
+       -> ye basics_site/releases.json mein naya version jod deta hai (purane list mein rehte hain)
+       (basics_site folder app folder ke bagal mein na ho to: set RELEASES_JSON=C:\path\releases.json)
+  4. dist folder ki 3 files R2 bucket mein upload karo:
+       BASICS-Daily-Setup-2.0.1.exe
+       BASICS-Daily-Setup-2.0.1.exe.blockmap
+       latest.yml
+     PURANE .exe R2 se DELETE MAT KARO - unhi se "All versions" page ke purane links chalte hain.
+  5. releases.json ko GitHub par push karo (site apne aap update).
+  6. Cloudflare > Caching > Purge cache (latest.yml purani na dikhe).
+  7. Test: https://updates.845165.xyz/latest.yml aur https://845165.xyz/downloads.html kholo.
+
+Purane version ko list se hatana ho: releases.json se wo entry hata do (R2 se file bhi hata sakte ho).

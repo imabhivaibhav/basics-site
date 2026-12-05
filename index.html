@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BASICS Daily - read, note and revise in one place</title>
+<meta name="description" content="BASICS Daily is a Windows study reader for newspaper PDFs, PIB press releases, subject notes and a vocabulary list. Powered by BASICS.">
+<link rel="icon" href="assets/favicon.ico">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="./"><img src="assets/icon.png" alt="" width="34" height="34"><span>BASICS Daily</span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="#features">Features</a>
+    <a href="#install">Install</a>
+    <a href="downloads.html">Downloads</a>
+    <a href="#faq">FAQ</a>
+    <a class="btn small" data-download href="#">Download</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <img class="wordmark" src="assets/logo.svg" alt="BASICS">
+  <h1>Read. Note. Revise.<br><span>All in one calm window.</span></h1>
+  <p class="lead">A Windows study reader for your daily newspaper PDFs, PIB press releases, subject notes and a personal vocabulary list.</p>
+  <div class="cta">
+    <a class="btn" data-download href="#">Download for Windows</a>
+    <a class="btn ghost" href="#features">See what it does</a>
+  </div>
+  <p class="meta" id="rel-meta">Windows 10 / 11 (64-bit)</p>
+  <p class="meta"><a href="downloads.html">Older versions</a></p>
+  <img class="shot" src="assets/screenshot.png" alt="BASICS Daily screenshot" onerror="this.remove()">
+</section>
+
+<section id="features" class="sec">
+  <h2>Everything you read, in one place</h2>
+  <div class="grid">
+    <article class="card"><div class="ic">&#128240;</div><h3>Daily newspaper PDFs</h3><p>Drop your own PDFs named DDMMYY.pdf into a folder. Jump between days, pick a date, open full screen.</p></article>
+    <article class="card"><div class="ic">&#127963;</div><h3>PIB press releases</h3><p>Read government press releases in a clean reader, with the Press Information Bureau credited as the source.</p></article>
+    <article class="card"><div class="ic">&#128218;</div><h3>Subject &amp; study notes</h3><p>Keep notes by subject and paper, edit chapters, and open the Word file when you need it.</p></article>
+    <article class="card"><div class="ic">&#128209;</div><h3>Vocabulary that sticks</h3><p>Select any word while reading, save it, see its meaning, and revise with flashcards.</p></article>
+    <article class="card"><div class="ic">&#10024;</div><h3>Optional AI helper</h3><p>Add your own Gemini key to summarise an article or ask about what is on screen. Fully optional.</p></article>
+    <article class="card"><div class="ic">&#128193;</div><h3>Your folders, your choice</h3><p>Choose where newspapers and notes live. Point it at a Google Drive folder to keep notes in sync.</p></article>
+  </div>
+  <div class="strip">
+    <div><b>Comfortable reading</b><span>Adjustable background, text brightness and font size, plus focus mode.</span></div>
+    <div><b>Private by design</b><span>No account. Your notes and vocabulary stay on your computer.</span></div>
+    <div><b>Self-updating</b><span>Checks for new versions and installs them for you.</span></div>
+  </div>
+</section>
+
+<section id="install" class="sec">
+  <h2>Install in three steps</h2>
+  <ol class="steps">
+    <li><b>Download</b> the installer using the button above.</li>
+    <li><b>Run it.</b> If Windows SmartScreen appears, click <i>More info</i>, then <i>Run anyway</i> (the app is not code-signed yet).</li>
+    <li><b>Choose your folders</b> in Settings: where your newspaper PDFs are, and where notes should be saved.</li>
+  </ol>
+  <p class="center"><a class="btn" data-download href="#">Download for Windows</a></p>
+</section>
+
+<section id="faq" class="sec">
+  <h2>Questions</h2>
+  <details><summary>Does it include newspapers?</summary><p>No. The app does not contain or distribute any newspaper. You use your own PDFs. PIB press releases are loaded from the official PIB website and credited to PIB.</p></details>
+  <details><summary>Does it work offline?</summary><p>Your PDFs and notes work offline. PIB releases, word meanings, AI and update checks need the internet.</p></details>
+  <details><summary>Where is my data stored?</summary><p>In the folders you choose in Settings, on your computer. Nothing is uploaded to us. See the <a href="legal.html">Privacy Policy</a> for what the optional online features send.</p></details>
+  <details><summary>Do I need a Gemini key?</summary><p>Only for the AI helper. Everything else works without it. The key is kept only on your computer.</p></details>
+  <details><summary>Does it update itself?</summary><p>Yes. The installed app checks this site's releases for a newer version and downloads it. You can also press <i>Check for updates</i> in Settings.</p></details>
+  <details><summary>Mac, Linux or phone?</summary><p>Not at the moment. BASICS Daily is for Windows 10 and 11, 64-bit.</p></details>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="fl"><img src="assets/icon.png" alt="" width="28" height="28"><span>BASICS Daily &middot; powered by <a href="https://845165.xyz">BASICS</a></span></div>
+  <p class="dom">845165.xyz</p>
+  <p>PIB press releases: source <a href="https://pib.gov.in" target="_blank" rel="noopener">Press Information Bureau, Government of India</a>. BASICS Daily is independent and not affiliated with or endorsed by PIB, the Government of India or any publisher.</p>
+  <p><a href="downloads.html">All downloads</a> &middot; <a href="legal.html">Terms &amp; Privacy</a> &middot; &copy; <span id="yr"></span> BASICS</p>
+</footer>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
