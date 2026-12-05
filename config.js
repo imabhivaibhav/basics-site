@@ -1,2 +1,2 @@
-// Where the installer + latest.yml are stored (Cloudflare R2 custom domain). Change once, if the domain changes.
-window.SITE = { updatesBase: 'basics-files.belicit.com' };
+// Your GitHub username and the PUBLIC repo that holds the Releases (installers). Change once.
+window.SITE = { githubUser: 'YOUR-GITHUB-USERNAME', githubRepo: 'basics-site' };
