@@ -17,10 +17,8 @@ B. Har naye version par
   4. releases.json ko basics-site repo mein push karo (site apne aap update).
   5. GitHub basics-site repo > Releases > Draft a new release
        Tag:  v2.0.1   (version ke aage v - exactly)
-       Attach: dist folder se ye 3 files
-         BASICS-Daily-Setup-2.0.1.exe
-         BASICS-Daily-Setup-2.0.1.exe.blockmap
-         latest.yml
+       Attach: dist folder se ye 3 files:
+         BASICS-Daily-Setup-2.0.1.exe, BASICS-Daily-Setup-2.0.1.exe.blockmap, latest.yml
      Publish release dabao (Draft/Pre-release nahi).
   6. Purane releases GitHub par rehte hain, isliye "All versions" page ke purane links chalte rehte hain.
   7. Test: https://github.com/<username>/basics-site/releases/latest/download/latest.yml  (text dikhna chahiye)
