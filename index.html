@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.className+=" js"</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BASICS Daily - read, note and revise in one place</title>
 <meta name="description" content="BASICS Daily is a Windows study reader for newspaper PDFs, PIB press releases, subject notes and a vocabulary list. Powered by BASICS.">
@@ -13,6 +14,7 @@
   <a class="brand" href="./"><img src="assets/icon.png" alt="" width="34" height="34"><span>BASICS Daily</span></a>
   <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
   <nav id="menu">
+    <a href="#tour">Preview</a>
     <a href="#features">Features</a>
     <a href="#install">Install</a>
     <a href="downloads.html">Downloads</a>
@@ -27,12 +29,24 @@
   <h1>Read. Note. Revise.<br><span>All in one calm window.</span></h1>
   <p class="lead">A Windows study reader for your daily newspaper PDFs, PIB press releases, subject notes and a personal vocabulary list.</p>
   <div class="cta">
-    <a class="btn" data-download href="#">Download for Windows</a>
-    <a class="btn ghost" href="#features">See what it does</a>
+    <a class="btn" id="hero-dl" data-download href="#">Download</a>
+    <a class="btn ghost" href="#tour">See how it works</a>
   </div>
   <p class="meta" id="rel-meta">Windows 10 / 11 (64-bit)</p>
+  <p class="meta" id="other-os"></p>
   <p class="meta"><a href="downloads.html">Older versions</a></p>
   <img class="shot" src="assets/screenshot.png" alt="BASICS Daily screenshot" onerror="this.remove()">
+</section>
+
+<section id="tour" class="tour">
+  <h2 style="text-align:center;margin:0 0 6px">See how it works</h2>
+  <p class="cap">Illustrations of the app interface.</p>
+<div class="show"><div class="txt"><span class="eyebrow">Newspaper</span><h3>Your daily paper, by date.</h3><p>Drop your newspaper PDFs into a folder. BASICS Daily lists them by date and opens any day in one click - clean, full size, no clutter.</p></div><div class="win m-news" aria-hidden="true"><div class="wb"><i></i><i></i><i></i><span>BASICS Daily</span></div><div class="wc"><div class="dates"><b>NEWSPAPER</b><u>07 Dec</u><u class="on">06 Dec</u><u>05 Dec</u><u>04 Dec</u><u>03 Dec</u></div><div class="paper"><div class="hl"></div><div class="hl s"></div><div class="cols"><div><i class="pic"></i><b class="ln w1"></b><b class="ln w2"></b><b class="ln w1"></b><b class="ln w3"></b><b class="ln w1"></b><b class="ln w2"></b><b class="ln w4"></b><b class="ln w1"></b><b class="ln w2"></b><b class="ln w3"></b></div><div><b class="ln w1"></b><b class="ln w2"></b><b class="ln w1"></b><b class="ln w3"></b><b class="ln w1"></b><b class="ln w2"></b><b class="ln w4"></b><b class="ln w1"></b><b class="ln w2"></b><b class="ln w3"></b></div><div><i class="pic"></i><b class="ln w1"></b><b class="ln w2"></b><b class="ln w1"></b><b class="ln w3"></b><b class="ln w1"></b><b class="ln w2"></b><b class="ln w4"></b><b class="ln w1"></b><b class="ln w2"></b><b class="ln w3"></b></div></div><div class="scan"></div></div></div></div></div>
+<div class="show rev"><div class="txt"><span class="eyebrow">PIB</span><h3>Press releases, sorted and readable.</h3><p>Today's releases grouped by ministry, with search and a distraction-free reader. Every article credits PIB as the source.</p></div><div class="win m-pib" aria-hidden="true"><div class="wb"><i></i><i></i><i></i><span>BASICS Daily - PIB</span></div><div class="wc"><div class="plist"><div class="ph"><b>PIB Press Releases</b><small>07 Dec · 142 releases</small></div><div class="srch">Search releases…</div><div class="grp">Ministry of Finance</div><div class="it d0">GST Council recommends changes in the rate structure</div><div class="it d1">Cabinet approves new scheme for rural connectivity</div><div class="it d2">India and partner nation sign trade pact</div><div class="grp">Ministry of Environment</div><div class="it">Updated national climate plan submitted</div></div><div class="read"><h4>Cabinet approves new scheme for rural connectivity</h4><small>Cabinet · 07 Dec</small><b class="ln w1"></b><b class="ln w2"></b><b class="ln w1"></b><b class="ln w3"></b><b class="ln w1"></b><b class="ln w1"></b><b class="ln w2"></b><b class="ln w4"></b><b class="ln w1"></b><b class="ln w2"></b><b class="ln w1"></b><b class="ln w3"></b><div class="src">Source: Press Information Bureau, Government of India</div></div></div></div></div>
+<div class="show"><div class="txt"><span class="eyebrow">AI helper</span><h3>One click: only the UPSC-relevant releases.</h3><p>Hundreds of releases a day. Press one button and the AI reads every title, then lists only what matters for UPSC - with the GS paper, a priority and the reason.</p></div><div class="win m-ai" aria-hidden="true"><div class="wb"><i></i><i></i><i></i><span>BASICS Daily - AI Assistant</span></div><div class="wc"><div><span class="chip">&#11088; UPSC picks from all PIB</span></div><div class="u q s12">Find the UPSC-relevant releases (142 checked).</div><div class="b"><div class="dots"><i></i><i></i><i></i></div><div class="hd q s36"><b>4 UPSC-relevant</b> out of 142 releases</div><div class="pk q s40"><b>Cabinet approves new scheme for rural connectivity</b><em><i>GS2</i> · ★★★ · Cabinet</em><span>Government scheme - governance and rural development</span></div><div class="pk q s48"><b>GST Council recommends changes in the rate structure</b><em><i>GS3</i> · ★★★ · Finance</em><span>Tax reform - economy and public finance</span></div><div class="pk q s56"><b>India and partner nation sign trade pact</b><em><i>GS2</i> · ★★ · External Affairs</em><span>Bilateral agreement - international relations</span></div><div class="pk q s64"><b>Updated national climate plan submitted</b><em><i>GS3</i> · ★★ · Environment</em><span>Climate commitments - environment</span></div></div></div></div></div>
+<div class="show rev"><div class="txt"><span class="eyebrow">Vocabulary</span><h3>Select a word. Save it. Revise later.</h3><p>Meet a hard word while reading? Select it and tap Save. It goes to your vocabulary list with its meaning, ready for flashcard revision.</p></div><div class="win m-voc" aria-hidden="true"><div class="wb"><i></i><i></i><i></i><span>BASICS Daily</span></div><div class="wc"><div style="width:100%"><h4>Reading: Global trade today</h4><div class="para">As new rules take effect, the separate regional markets slowly <mark>coalesce</mark> around a single common standard, and firms adjust their supply chains to match the shift.<span class="sv">+ Save word</span></div></div><div class="toast q s48"><b>Saved to vocabulary</b><span><b style="display:inline">coalesce</b> - to come together and form one whole</span></div></div></div></div>
+<div class="show"><div class="txt"><span class="eyebrow">Notes</span><h3>Reading that is easy on the eyes.</h3><p>Slide the background from black to white, adjust text brightness and size, and keep subject-wise notes in clean chapters you can edit.</p></div><div class="win m-read" aria-hidden="true"><div class="wb"><i></i><i></i><i></i><span>BASICS Daily - Notes</span></div><div class="wc"><div class="tb"><button>A−</button><button>A+</button><span class="sl">Background <span class="trk"><i></i></span></span><span class="sl">Text <span class="trk t"><i></i></span></span><button>✎ Edit</button></div><div class="pg"><div class="crumb" style="color:#2563eb">GS2 › Polity › Chapter 3</div><h4>Federalism in India</h4><p>The Constitution divides powers between the Union and the States through three lists. Cooperative federalism is supported by bodies that bring both levels together.</p><p>Revise each chapter in a clean layout, then change the look until it feels right for your eyes.</p></div></div></div></div>
+<div class="show rev"><div class="txt"><span class="eyebrow">Settings</span><h3>Your folders. Your updates.</h3><p>Choose where newspapers and notes live - even a Google Drive folder. Turn automatic updates on or off whenever you like.</p></div><div class="win m-set" aria-hidden="true"><div class="wb"><i></i><i></i><i></i><span>BASICS Daily - Settings</span></div><div class="wc"><div class="card"><h4>Settings</h4><label>Newspaper folder</label><div class="row"><div class="f">D:\Newspapers</div><div class="bt">Browse…</div></div><label>Notes &amp; data folder</label><div class="row"><div class="f">G:\My Drive\BASICS Notes</div><div class="bt">Browse…</div></div><div class="tg"><span class="sw"></span>Download and install updates automatically</div><div class="upd"><span class="bt p">Check for updates</span><span class="st"><span class="a">Checking…</span><span class="b">You have the latest version.</span></span></div></div></div></div></div>
 </section>
 
 <section id="features" class="sec">
@@ -56,7 +70,7 @@
   <h2>Install in three steps</h2>
   <ol class="steps">
     <li><b>Download</b> the installer using the button above.</li>
-    <li><b>Run it.</b> If Windows SmartScreen appears, click <i>More info</i>, then <i>Run anyway</i> (the app is not code-signed yet).</li>
+    <li><b>Run it.</b> On Windows, if SmartScreen appears, click <i>More info</i>, then <i>Run anyway</i> (the app is not code-signed yet).</li>
     <li><b>Choose your folders</b> in Settings: where your newspaper PDFs are, and where notes should be saved.</li>
   </ol>
   <p class="center"><a class="btn" data-download href="#">Download for Windows</a></p>
