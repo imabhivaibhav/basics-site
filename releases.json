@@ -1,10 +1,21 @@
 {
   "releases": [
     {
+      "version": "2.1.0",
+      "date": "2026-12-07",
+      "files": { "win": "BASICS-Daily-Setup-2.1.0.exe" },
+      "sizes": {},
+      "notes": [
+        "Auto-update switch in Settings",
+        "AI: UPSC picks from all PIB releases",
+        "Fix: chapter click after opening PIB"
+      ]
+    },
+    {
       "version": "2.0.0",
       "date": "2026-12-05",
-      "file": "BASICS-Daily-Setup-2.0.0.exe",
-      "size": "",
+      "files": { "win": "BASICS-Daily-Setup-2.0.0.exe" },
+      "sizes": {},
       "notes": ["First release"]
     }
   ]
