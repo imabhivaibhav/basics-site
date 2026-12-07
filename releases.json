@@ -1,10 +1,27 @@
 {
   "releases": [
     {
+      "version": "2.1.2",
+      "date": "2026-12-07",
+      "file": "BASICS-Daily-Setup-2.1.2.exe",
+      "files": {
+        "win": "BASICS-Daily-Setup-2.1.2.exe"
+      },
+      "sizes": {},
+      "notes": [
+        "Faster AI replies: new Fast / Balanced / Best quality switch in AI settings",
+        "Notes toolbar tidied: Bar, Reset and Print now live under a three-dots menu",
+        "BASICS Daily name shown at the top of the app",
+        "Installer now shows the BASICS logo"
+      ]
+    },
+    {
       "version": "2.1.0",
       "date": "2026-12-07",
       "file": "BASICS-Daily-Setup-2.1.0.exe",
-      "files": { "win": "BASICS-Daily-Setup-2.1.0.exe" },
+      "files": {
+        "win": "BASICS-Daily-Setup-2.1.0.exe"
+      },
       "sizes": {},
       "notes": [
         "Auto-update switch in Settings",
@@ -16,9 +33,17 @@
       "version": "2.0.0",
       "date": "2026-12-05",
       "file": "BASICS-Daily-Setup-2.0.0.exe",
-      "files": { "win": "BASICS-Daily-Setup-2.0.0.exe" },
+      "files": {
+        "win": "BASICS-Daily-Setup-2.0.0.exe"
+      },
       "sizes": {},
-      "notes": ["First release"]
+      "notes": [
+        "Read your daily newspaper PDFs by date in one clean reader",
+        "PIB press releases grouped by ministry, with a distraction-free reader",
+        "Save words while reading and revise them with flashcards",
+        "Subject-wise study notes with adjustable background, text and font size",
+        "Optional AI helper to summarise articles and answer questions"
+      ]
     }
   ]
 }
