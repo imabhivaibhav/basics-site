@@ -1,6 +1,24 @@
 {
   "releases": [
     {
+      "version": "2.2.1",
+      "date": "2026-12-08",
+      "file": "BASICS-Daily-Setup-2.2.1.exe",
+      "files": {
+        "win": "BASICS-Daily-Setup-2.2.1.exe"
+      },
+      "sizes": {},
+      "notes": [
+        "6 new AI models (Cerebras, Mistral, NVIDIA, SambaNova, LLM7, Hugging Face)",
+        "Recommended models at the top of each dropdown, with short notes",
+        "Apply button to switch models instantly",
+        "Active model shown on provider cards and in the chat header",
+        "Speed presets (Fast / Balanced / Best) that switch all model at once",
+        "Sticky 'Back to chat' button in settings",
+        "Bugs fixed"
+      ]
+    },
+    {
       "version": "2.1.2",
       "date": "2026-12-07",
       "file": "BASICS-Daily-Setup-2.1.2.exe",
